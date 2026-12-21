@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد خضر الخليفة | مهندس آلات ثقيلة ومستشار هندسي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['Cairo', 'sans-serif'] },
+  colors: { ink: '#1c2541', brand: '#c0283d', mist: '#f3f5f9', steel: '#5b6785', line: '#dfe3ec' }
+}}};
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 76px; }
+  .bar > i { display:block; height:100%; border-radius:999px; background:#c0283d; width:0; transition:width 1.1s ease; }
+  .tl::before { content:""; position:absolute; top:6px; bottom:0; inset-inline-start:7px; width:2px; background:#dfe3ec; }
+  :focus-visible { outline:3px solid #c0283d; outline-offset:2px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .bar > i { transition:none; } }
+  @media print {
+    header, #contact, .no-print { display:none !important; }
+    body { background:#fff; }
+    section { break-inside:avoid; }
+    .bar > i { width:var(--w) !important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  }
+</style>
+</head>
+<body class="bg-mist text-ink font-sans antialiased">
+
+<!-- Header -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-line">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="#home" class="flex items-center gap-2 font-black text-lg">
+      <span class="w-9 h-9 rounded-lg bg-brand text-white grid place-items-center text-sm">م.خ</span>
+      <span class="hidden sm:inline">محمد الخليفة</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-steel">
+      <a class="hover:text-brand" href="#home">الرئيسية</a>
+      <a class="hover:text-brand" href="#exp">الخبرات</a>
+      <a class="hover:text-brand" href="#skills">المهارات</a>
+      <a class="hover:text-brand" href="#edu">التعليم</a>
+      <a class="hover:text-brand" href="#projects">المشاريع</a>
+      <a class="hover:text-brand" href="#contact">اتصل بي</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button onclick="window.print()" class="no-print bg-ink text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-brand transition-colors">تحميل CV</button>
+      <button id="menuBtn" class="md:hidden w-10 h-10 grid place-items-center rounded-lg border border-line" aria-label="القائمة" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="hidden md:hidden border-t border-line bg-white px-4 py-2 text-sm font-semibold text-steel">
+    <a class="block py-2" href="#home">الرئيسية</a><a class="block py-2" href="#exp">الخبرات</a>
+    <a class="block py-2" href="#skills">المهارات</a><a class="block py-2" href="#edu">التعليم</a>
+    <a class="block py-2" href="#projects">المشاريع</a><a class="block py-2" href="#contact">اتصل بي</a>
+  </nav>
+</header>
+
+<main>
+<!-- Hero -->
+<section id="home" class="max-w-6xl mx-auto px-4 pt-12 pb-8">
+  <div class="grid md:grid-cols-[1fr_auto] gap-10 items-center">
+    <div>
+      <span class="inline-flex items-center gap-2 text-xs font-bold bg-white border border-line rounded-full px-3 py-1 text-steel">
+        <i class="w-2 h-2 rounded-full bg-emerald-500"></i> متاح للمشاريع والاستشارات الهندسية
+      </span>
+      <h1 class="mt-4 text-4xl md:text-5xl font-black leading-tight">محمد خضر إبراهيم الخليفة</h1>
+      <p class="mt-2 text-xl font-semibold text-brand">مهندس آلات ثقيلة ومستشار هندسي</p>
+      <p class="mt-4 text-steel leading-8 max-w-2xl">مهندس ميكانيكي متخصص في صيانة وتشغيل الآليات الثقيلة والمعدات الإنشائية، بخبرة عملية تزيد عن 7 سنوات في الصيانة الميكانيكية والهيدروليكية، وتشخيص الأعطال وإصلاحها، وتنفيذ برامج الصيانة الوقائية والتصحيحية. يتابع أداء المعدات ويحلل المشكلات الفنية لرفع كفاءة التشغيل وتقليل فترات التوقف، مع الالتزام بمعايير السلامة والجودة.</p>
+      <div class="mt-6 flex flex-wrap gap-3 no-print">
+        <a href="#contact" class="bg-brand text-white font-bold px-6 py-3 rounded-lg hover:bg-ink transition-colors">تواصل معي</a>
+        <a href="#projects" class="bg-white border border-line font-bold px-6 py-3 rounded-lg hover:border-ink transition-colors">عرض المشاريع</a>
+      </div>
+    </div>
+    <div class="justify-self-center">
+      <div class="p-2 rounded-full border-2 border-dashed border-brand/40">
+        <div class="w-56 h-56 md:w-64 md:h-64 rounded-full overflow-hidden bg-ink grid place-items-center text-white text-5xl font-black">
+          <img src="logo.png" alt="محمد خضر إبراهيم الخليفة" class="w-full h-full object-cover" onerror="this.remove()">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="mt-10 bg-white border border-line rounded-2xl grid grid-cols-2 md:grid-cols-4 divide-line md:divide-x md:divide-x-reverse">
+    <div class="p-6 text-center"><div class="text-3xl font-black text-ink">+7</div><div class="text-sm text-steel mt-1">سنوات خبرة</div></div>
+    <div class="p-6 text-center"><div class="text-3xl font-black text-ink">6</div><div class="text-sm text-steel mt-1">سنوات في JCB</div></div>
+    <div class="p-6 text-center"><div class="text-3xl font-black text-ink">4</div><div class="text-sm text-steel mt-1">مشاريع ميدانية</div></div>
+    <div class="p-6 text-center"><div class="text-3xl font-black text-ink">9</div><div class="text-sm text-steel mt-1">مجالات فنية</div></div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="exp" class="bg-white border-y border-line py-14">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">الخبرات العملية</h2>
+    <p class="text-center text-steel mt-1 mb-10">المسيرة المهنية</p>
+    <div class="tl relative ps-10">
+      <i class="absolute top-1.5 inset-inline-start-0 w-4 h-4 rounded-full bg-brand ring-4 ring-white" style="inset-inline-start:0"></i>
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h3 class="text-xl font-bold">مهندس صيانة ميكانيكية</h3>
+        <span class="text-xs font-bold bg-ink text-white rounded-md px-3 py-1">2020 - 2026</span>
+      </div>
+      <p class="text-steel text-sm mt-1">شركة JCB</p>
+      <p class="mt-3 text-steel leading-8">متابعة وإدارة أعمال الصيانة للآليات الثقيلة والمعدات الإنشائية، مع قراءة المخططات والكتالوجات الفنية لتشخيص الأعطال وإصلاحها.</p>
+      <ul class="mt-4 grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+        <li class="flex gap-2"><b class="text-brand">•</b>صيانة محركات الديزل (Diesel Engines)</li>
+        <li class="flex gap-2"><b class="text-brand">•</b>أنظمة الهيدروليك (Hydraulic Systems)</li>
+        <li class="flex gap-2"><b class="text-brand">•</b>صيانة الحفارات واللوادر والآليات الثقيلة</li>
+        <li class="flex gap-2"><b class="text-brand">•</b>تشخيص الأعطال الميكانيكية والهيدروليكية</li>
+        <li class="flex gap-2"><b class="text-brand">•</b>أنظمة نقل الحركة (Transmission)</li>
+        <li class="flex gap-2"><b class="text-brand">•</b>أنظمة التبريد والتزييت</li>
+        <li class="flex gap-2"><b class="text-brand">•</b>الصيانة الوقائية والتصحيحية</li>
+        <li class="flex gap-2"><b class="text-brand">•</b>قراءة المخططات والكتالوجات الفنية</li>
+        <li class="flex gap-2"><b class="text-brand">•</b>متابعة وإدارة أعمال الصيانة</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="py-14">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">المهارات والخبرات التقنية</h2>
+    <p class="text-center text-steel mt-1 mb-10">الأدوات والمهارات التي أتقنها</p>
+    <div class="space-y-5" id="bars">
+      <div><div class="flex justify-between text-sm font-semibold mb-2"><span>تشخيص الأعطال الفنية</span><span>95%</span></div><div class="bar h-2.5 rounded-full bg-line" style="--w:95%"><i data-w="95%"></i></div></div>
+      <div><div class="flex justify-between text-sm font-semibold mb-2"><span>الأنظمة الميكانيكية والهيدروليكية</span><span>92%</span></div><div class="bar h-2.5 rounded-full bg-line" style="--w:92%"><i data-w="92%"></i></div></div>
+      <div><div class="flex justify-between text-sm font-semibold mb-2"><span>التخطيط وتنظيم أعمال الصيانة</span><span>90%</span></div><div class="bar h-2.5 rounded-full bg-line" style="--w:90%"><i data-w="90%"></i></div></div>
+      <div><div class="flex justify-between text-sm font-semibold mb-2"><span>تحليل المشكلات وإيجاد الحلول</span><span>90%</span></div><div class="bar h-2.5 rounded-full bg-line" style="--w:90%"><i data-w="90%"></i></div></div>
+      <div><div class="flex justify-between text-sm font-semibold mb-2"><span>العمل الجماعي وقيادة فرق العمل</span><span>88%</span></div><div class="bar h-2.5 rounded-full bg-line" style="--w:88%"><i data-w="88%"></i></div></div>
+    </div>
+    <div class="mt-8 flex flex-wrap justify-center gap-2 text-sm">
+      <span class="bg-white border border-line rounded-lg px-3 py-1.5">إدارة الوقت والعمل تحت الضغط</span>
+      <span class="bg-white border border-line rounded-lg px-3 py-1.5">إعداد التقارير الفنية</span>
+      <span class="bg-white border border-line rounded-lg px-3 py-1.5">معايير السلامة المهنية</span>
+      <span class="bg-white border border-line rounded-lg px-3 py-1.5">الأدوات والمعدات الهندسية</span>
+      <span class="bg-white border border-line rounded-lg px-3 py-1.5">Diesel Engines</span>
+      <span class="bg-white border border-line rounded-lg px-3 py-1.5">Hydraulics</span>
+      <span class="bg-white border border-line rounded-lg px-3 py-1.5">Transmission</span>
+      <span class="bg-white border border-line rounded-lg px-3 py-1.5">Preventive Maintenance</span>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="edu" class="bg-white border-y border-line py-14">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">التعليم والتخصص</h2>
+    <p class="text-center text-steel mt-1 mb-10">المؤهل الأكاديمي والتخصص المهني</p>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="border border-line rounded-2xl p-6">
+        <h3 class="font-bold text-lg mb-4">التعليم الأكاديمي</h3>
+        <p class="font-semibold">بكالوريوس الهندسة الميكانيكية</p>
+        <p class="text-sm text-steel mt-1">جامعة وادي النيل (Wadi Al-Nil University)</p>
+      </div>
+      <div class="border border-line rounded-2xl p-6">
+        <h3 class="font-bold text-lg mb-4">التخصص المهني</h3>
+        <p class="text-steel leading-8">صيانة وتشغيل الآليات الثقيلة والمعدات الإنشائية والأنظمة الميكانيكية والهيدروليكية.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="py-14">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">أبرز المشاريع والخبرات الميدانية</h2>
+    <p class="text-center text-steel mt-1 mb-10">أعمال صيانة وتشخيص نفذتها في الميدان</p>
+    <div class="grid md:grid-cols-2 gap-6">
+      <article class="bg-white border border-line rounded-2xl p-6">
+        <div class="flex items-start gap-4">
+          <div class="shrink-0 w-12 h-12 rounded-xl bg-ink text-white grid place-items-center font-black">1</div>
+          <div>
+            <h3 class="font-bold text-lg leading-snug">صيانة وإعادة تأهيل الحفارات</h3>
+            <p class="text-xs text-steel">Excavator Maintenance &amp; Overhaul</p>
+          </div>
+        </div>
+        <ul class="mt-4 text-sm text-steel leading-8 list-disc ps-5 marker:text-brand">
+          <li>تنفيذ أعمال الصيانة الدورية والإصلاحات الميكانيكية.</li><li>فحص المحركات وأنظمة الهيدروليك.</li><li>تشخيص الأعطال وتحسين كفاءة التشغيل.</li>
+        </ul>
+      </article>
+      <article class="bg-white border border-line rounded-2xl p-6">
+        <div class="flex items-start gap-4">
+          <div class="shrink-0 w-12 h-12 rounded-xl bg-ink text-white grid place-items-center font-black">2</div>
+          <div>
+            <h3 class="font-bold text-lg leading-snug">صيانة اللوادر والمعدات الإنشائية</h3>
+            <p class="text-xs text-steel">Wheel Loaders &amp; Construction Equipment</p>
+          </div>
+        </div>
+        <ul class="mt-4 text-sm text-steel leading-8 list-disc ps-5 marker:text-brand">
+          <li>فحص وصيانة أنظمة نقل الحركة.</li><li>صيانة المحركات وأنظمة التبريد.</li><li>متابعة جاهزية المعدات وتقليل الأعطال.</li>
+        </ul>
+      </article>
+      <article class="bg-white border border-line rounded-2xl p-6">
+        <div class="flex items-start gap-4">
+          <div class="shrink-0 w-12 h-12 rounded-xl bg-ink text-white grid place-items-center font-black">3</div>
+          <div>
+            <h3 class="font-bold text-lg leading-snug">تشخيص وإصلاح الأنظمة الهيدروليكية</h3>
+            <p class="text-xs text-steel">Hydraulic Systems Troubleshooting</p>
+          </div>
+        </div>
+        <ul class="mt-4 text-sm text-steel leading-8 list-disc ps-5 marker:text-brand">
+          <li>فحص المضخات والصمامات الهيدروليكية.</li><li>تشخيص تسربات الزيت وضعف ضغط النظام.</li><li>فحص المحركات الهيدروليكية وأداء الدوائر.</li>
+        </ul>
+      </article>
+      <article class="bg-white border border-line rounded-2xl p-6">
+        <div class="flex items-start gap-4">
+          <div class="shrink-0 w-12 h-12 rounded-xl bg-ink text-white grid place-items-center font-black">4</div>
+          <div>
+            <h3 class="font-bold text-lg leading-snug">تطوير برامج الصيانة الوقائية</h3>
+            <p class="text-xs text-steel">Preventive Maintenance Program</p>
+          </div>
+        </div>
+        <ul class="mt-4 text-sm text-steel leading-8 list-disc ps-5 marker:text-brand">
+          <li>إعداد جداول الصيانة الدورية.</li><li>متابعة سجلات الأعطال والإصلاحات.</li><li>تحسين الاعتمادية التشغيلية للمعدات.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="max-w-5xl mx-auto px-4 pb-14">
+  <div class="bg-ink text-white rounded-3xl p-8 md:p-12">
+    <h2 class="text-2xl md:text-3xl font-black text-center">عندك عطل أو مشروع صيانة؟</h2>
+    <p class="text-center text-white/70 mt-2 mb-8">أرسل لي تفاصيل المعدة أو المشكلة وسأرد عليك في أقرب وقت.</p>
+    <form id="msgForm" class="grid md:grid-cols-2 gap-3">
+      <input id="fName" required placeholder="الاسم" class="rounded-lg px-4 py-3 text-ink bg-white">
+      <input id="fMail" type="email" required placeholder="بريدك الإلكتروني" class="rounded-lg px-4 py-3 text-ink bg-white" dir="ltr" style="text-align:right">
+      <textarea id="fMsg" required rows="4" placeholder="اكتب رسالتك" class="md:col-span-2 rounded-lg px-4 py-3 text-ink bg-white"></textarea>
+      <button class="md:col-span-2 bg-brand font-bold py-3 rounded-lg hover:bg-white hover:text-ink transition-colors">إرسال الرسالة</button>
+    </form>
+    <div class="mt-8 pt-6 border-t border-white/15 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-white/80">
+      <a href="tel:+249900799712" dir="ltr">+249 900 799 712</a>
+      <a href="mailto:khdr86912@gmail.com" dir="ltr">khdr86912@gmail.com</a>
+      <span>السودان</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-line bg-white no-print">
+  <div class="max-w-6xl mx-auto px-4 py-6 flex flex-wrap items-center justify-between gap-3 text-sm text-steel">
+    <span>© 2026 محمد خضر إبراهيم الخليفة. جميع الحقوق محفوظة.</span>
+    <nav class="flex gap-4 font-semibold">
+      <a class="hover:text-brand" href="#home">الرئيسية</a><a class="hover:text-brand" href="#exp">الخبرات</a>
+      <a class="hover:text-brand" href="#skills">المهارات</a><a class="hover:text-brand" href="#projects">المشاريع</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  const btn = document.getElementById('menuBtn'), mnav = document.getElementById('mobileNav');
+  btn.addEventListener('click', () => {
+    const open = mnav.classList.toggle('hidden') === false;
+    btn.setAttribute('aria-expanded', open);
+  });
+  mnav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mnav.classList.add('hidden'); btn.setAttribute('aria-expanded', false); }));
+
+  // Skill bars fill when visible
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.querySelectorAll('i[data-w]').forEach(i => i.style.width = i.dataset.w); io.unobserve(e.target); }
+  }), { threshold: .3 });
+  io.observe(document.getElementById('bars'));
+
+  // Contact form opens the visitor's mail app
+  document.getElementById('msgForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const n = fName.value, m = fMail.value, t = fMsg.value;
+    location.href = 'mailto:khdr86912@gmail.com?subject=' + encodeURIComponent('رسالة من ' + n) +
+      '&body=' + encodeURIComponent(t + '\n\n' + n + ' - ' + m);
+  });
+</script>
+</body>
+</html>
